@@ -37,7 +37,7 @@ def run_experiments(n, first_seed, population_size, scenario):
 SCENARIO_LABELS = {'normal':'Normal conditions', 'low':'Low — illustrative slowdown', 'moderate':'Moderate — illustrative slowdown', 'high':'High — illustrative slowdown'}
 
 
-st.sidebar.title('EvacSim v2')
+st.sidebar.title('EvacSim')
 st.sidebar.caption('ABM · Decision theory · Statistics')
 page = st.sidebar.radio('Navigate', ['Overview', '3D simulation', 'Statistical analysis', 'Methodology'], key='evacsim_navigation')
 st.sidebar.divider()
