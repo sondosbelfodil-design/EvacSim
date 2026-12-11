@@ -14,6 +14,47 @@ from abm_interactive_app import build_dashboard, COLORS
 
 st.set_page_config(page_title='EvacSim | ABM laboratory', page_icon='🏢', layout='wide')
 
+st.markdown("""
+<style>
+
+.stApp {
+    background: #0D1B2A !important;
+    color: #E0E1DD !important;
+}
+
+[data-testid="stAppViewContainer"] {
+    background: #0D1B2A !important;
+}
+
+[data-testid="stSidebar"] {
+    background: #1B263B !important;
+}
+
+[data-testid="stHeader"] {
+    background: #0D1B2A !important;
+}
+
+h1, h2, h3, h4, p, label {
+    color: #E0E1DD !important;
+}
+
+[data-testid="stMetric"] {
+    background: #1B263B;
+    border: 1px solid #415A77;
+    border-radius: 12px;
+    padding: 16px;
+}
+
+.stButton > button {
+    background: #FF9B55 !important;
+    color: #0D1B2A !important;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+</style>
+""", unsafe_allow_html=True)
+
 from evacsim_theme import apply_theme, render_homepage
 apply_theme(st)
 ROOT = Path(__file__).resolve().parent
